@@ -10,20 +10,25 @@ Separador inteligente de texto para traducción. Aplicación de escritorio con i
 - **Une partes**: recompone los archivos de partes generados previamente en un solo archivo unido.
 - **Genera un índice**: crea un archivo `_indice.txt` con el detalle de cada parte generada.
 
-## Requisitos
-
-- Python 3.10 o superior
-- PyQt6
-
-## Instalación en Linux
-
-### 1. Instalar Python y pip (si no están instalados)
+## Instalación rápida (Debian / Ubuntu)
 
 ```bash
-# Debian / Ubuntu
 sudo apt update
-sudo apt install python3 python3-pip python3-venv
+sudo apt install python3 python3-pyqt6
+git clone https://github.com/tu-usuario/youtube-subtitle-text-separator.git
+cd youtube-subtitle-text-separator
+python3 text_separator.py
+```
 
+Eso es todo. Sin venv, sin pip. El paquete `python3-pyqt6` viene directo de los repositorios oficiales.
+
+## Instalación en otras distribuciones / con pip
+
+Si usas **Fedora**, **Arch** u otra distro, o prefieres instalar con pip:
+
+### 1. Instalar Python
+
+```bash
 # Fedora
 sudo dnf install python3 python3-pip
 
@@ -48,21 +53,15 @@ source venv/bin/activate
 pip install PyQt6
 ```
 
-**Opción B — Sin entorno virtual (instalación global):**
+**Opción B — Sin entorno virtual:**
 
 ```bash
 pip install --user PyQt6
 ```
 
-> **Nota:** con `--user` las dependencias se instalan solo para tu usuario, sin permisos de administrador. Si usas una distribución que separa `pip` y `pip3`, asegúrate de usar `pip3`.
-
 ### 4. Ejecutar la aplicación
 
 ```bash
-# Con entorno virtual (activar primero si no lo está)
-python3 text_separator.py
-
-# Sin entorno virtual
 python3 text_separator.py
 ```
 
