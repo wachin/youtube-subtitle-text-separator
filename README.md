@@ -1,0 +1,1 @@
+# youtube-subtitle-text-separator
