@@ -10,6 +10,21 @@ Separador inteligente de texto para traducción. Aplicación de escritorio con i
 - **Une partes**: recompone los archivos de partes generados previamente en un solo archivo unido.
 - **Genera un índice**: crea un archivo `_indice.txt` con el detalle de cada parte generada.
 
+## ¿Para qué sirve este flujo de trabajo?
+
+Este separador está pensado para acompañar a [youtube-subtitle-downloader](https://github.com/wachin/youtube-subtitle-downloader), una herramienta para descargar subtítulos de YouTube.
+
+El problema: cuando los subtítulos de un video son muy largos, las IAs gratuitas (ChatGPT free, Gemini, DeepL free, etc.) no traducen todo el texto de una sola vez. Se cortan y te devuelven una traducción incompleta.
+
+La solución:
+
+1. **Descarga los subtítulos** con [youtube-subtitle-downloader](https://github.com/wachin/youtube-subtitle-downloader) → obtienes un archivo `.srt`.
+2. **Limpia y corta el texto** con este separador → obtienes varias partes de ~1800 palabras (o el límite que elijas).
+3. **Traduce cada parte por separado** pegándola en tu IA favorita.
+4. **Une las partes traducidas** usando el botón "Unir partes".
+
+De esta forma aprovechas al máximo las herramientas de IA sin pagar, traduciendo video completo por partes.
+
 ## Instalación rápida (Debian / Ubuntu)
 
 ```bash
